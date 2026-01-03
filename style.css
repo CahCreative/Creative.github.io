@@ -1,0 +1,106 @@
+.jumbotron {
+  padding-top: 12rem;
+  background-color: #e6e8ff;
+}
+#galery {
+  padding-top: 1rem;
+  background-color: #fdfdfd;
+}
+
+section {
+  padding-top: 5rem;
+}
+#about {
+  background-color: #e6e8ff;
+}
+#contact {
+  background-color: #e6e8ff;
+}
+
+svg {
+  margin-bottom: -1px;
+}
+.brand-logo {
+  margin-right: 2px;
+}
+
+.navbar-brand {
+  font-size: 1.2rem; /* ubah ukuran */
+  font-weight: 500;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.navbar .nav-link {
+  font-size: 1.2rem; /* ukuran menu */
+  color: #fff;
+  margin-left: 10px;
+}
+.hero-img {
+  width: 415px;
+  object-fit: cover;
+  position: relative;
+  z-index: 2;
+}
+.lingkaran {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  width: 160px;
+  height: 160px;
+  margin: auto;
+  background-color: #474aff;
+  color: #ffffff;
+}
+
+.lingkaran i {
+  font-size: 50px;
+}
+
+/* BLOB WARNA */
+.blob {
+  position: absolute;
+  width: 550px;
+  height: 610px;
+  background: linear-gradient(135deg, #e589fc, #3d40fc);
+  border-radius: 60% 40% 70% 30% / 40% 60% 40% 60%;
+  top: -35px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+.social-icons a {
+  color: #3352ff;
+  font-size: 1.4rem;
+  transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    text-align: center;
+    padding-top: 80px;
+  }
+
+  .hero-img {
+    width: 150px;
+    margin-top: 22px;
+  }
+
+  .blob {
+    width: 180px;
+    height: 230px;
+    top: -1px;
+  }
+
+  .display-4 {
+    font-size: 2rem;
+  }
+
+  .lead {
+    font-size: 1rem;
+  }
+}
